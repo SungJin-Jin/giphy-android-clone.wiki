@@ -6,6 +6,7 @@
   - Favorites 화면
      - Favorite 된 아이템들의 목록
   - Favorites된 목록은 앱을 다시 시작해도 유지되도록 구현
+  - Target API 29 / Min API 19
 
 ## 1. API
 
